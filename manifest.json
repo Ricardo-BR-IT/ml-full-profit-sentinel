@@ -1,0 +1,27 @@
+{
+  "slug": "ml-full-profit-sentinel",
+  "name": "ML-Full-Profit-Sentinel",
+  "platform": "mercadolivre",
+  "niche": "Mercado Livre DevCenter App Store • Financial Reconciliation & Margin Protection",
+  "pitch_summary": "Automates real-time net margin calculation by cross-referencing Mercado Livre payout reports with SKU-level landed costs, automatically flagging listings where Mercado Envios Full storage fees and commission tiers erode profitability below a defined floor.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "sync_payout_reconciliation",
+    "calculate_sku_net_margin",
+    "trigger_repricing_floor_alert"
+  ],
+  "sample_payload": {
+    "listing_id": "MLB123456789",
+    "landed_cost_brl": 45.5,
+    "tax_regime": "simples_nacional",
+    "storage_fee_daily": 0.12,
+    "min_margin_threshold": 0.15,
+    "is_full_enabled": true
+  },
+  "scopes": [
+    "read",
+    "write",
+    "offline_access"
+  ],
+  "payment_url": "https://buy.stripe.com/5kQ9AVaohf4Ce8A8ob9N00k"
+}
